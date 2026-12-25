@@ -70,7 +70,7 @@ The development server usually runs at http://localhost:5173; check the terminal
 
 ## Project status
 
-This README documents the repository structure and available scripts. Add screenshots, a live demo link, deployment details, and a concise list of implemented user-facing features when those are ready to share.
+This README documents the repository structure and available scripts. 
 
 ## Author
 
